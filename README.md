@@ -174,7 +174,7 @@ This platform is built using a **multi-agent system**:
 - [ ] Voice integration
 
 ---
-
+<!-- 
 ## ⚡ Getting Started
 
 ```bash
@@ -185,4 +185,4 @@ git clone https://github.com/your-repo/ai-writing-platform.git
 cd ai-writing-platform
 
 # Run with Docker
-docker-compose up -d
+docker-compose up -d -->
